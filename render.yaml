@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: noticeshield
+    env: python
+    plan: free
+    buildCommand: echo "stdlib only, nothing to build"
+    startCommand: python3 -m noticeshield.web
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
